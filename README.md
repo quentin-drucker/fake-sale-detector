@@ -5,7 +5,7 @@ low from a fake "sale".
 
 **[See the prices](https://quentin-drucker.github.io/fake-sale-detector/)**
 
-![Game boxes on a dark pegboard shelf, each with a yellow price label, a claimed discount and a small price chart](preview.png)
+[![The main page: a punch card counting days of prices, a box for checking any game, and game boxes on a dark pegboard shelf with yellow price labels](preview.png)](https://quentin-drucker.github.io/fake-sale-detector/)
 
 It tracks 24 games. Recording started on December 25, 2026, so the first verdicts are due around January 24, 2027.
 
