@@ -1,0 +1,42 @@
+{
+ "tracked": [
+  "1086940",
+  "632470",
+  "1145350"
+ ],
+ "products": {
+  "632470": {
+   "title": "Disco Elysium - The Final Cut",
+   "dealID": "Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D",
+   "anyStoreLow": {
+    "price": 3.59,
+    "date": "2025-10-13"
+   },
+   "history": [
+    ["2026-12-25", 3.99, 39.99]
+   ]
+  },
+  "1086940": {
+   "title": "Baldur's Gate 3",
+   "dealID": "fhCVJrHAZMavLVhZUO%2F9lmnBju1KGSEwuceGgK7ByXs%3D",
+   "anyStoreLow": {
+    "price": 38.99,
+    "date": "2026-12-17"
+   },
+   "history": [
+    ["2026-12-25", 38.99, 59.99]
+   ]
+  },
+  "1145350": {
+   "title": "Hades II",
+   "dealID": "bvpO%2FWkluJf8hKbYUbwauDKGpNUvoJOSBDiJNUP2Jf0%3D",
+   "anyStoreLow": {
+    "price": 17.99,
+    "date": "2026-12-17"
+   },
+   "history": [
+    ["2026-12-25", 17.99, 29.99]
+   ]
+  }
+ }
+}

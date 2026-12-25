@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake Sale Detector</title>
+<meta name="description" content="Records Steam prices every day and tells a real low from a fake sale.">
+<meta name="theme-color" content="#d5dde2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect y='5' width='32' height='22' rx='3' fill='%23ffd60a'/><path d='M7 21 25 11' stroke='%23152238' stroke-width='4'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="page.js"></script>
+</head>
+<body>
+<header>
+  <h1>Fake Sale Detector</h1>
+  <p>A “sale” means little until you know what the thing usually costs. This records the Steam price of each game once a day and judges the sale against that history.</p>
+</header>
+
+<main>
+  <section aria-labelledby="tracked">
+    <h2 id="tracked">On the shelf now</h2>
+    <div id="products"><p>Loading prices…</p></div>
+    <p class="add"><a id="add" href="https://github.com/quentin-drucker/fake-sale-detector/edit/main/links.txt">Add a product</a> by pasting its Steam link on a new line. On your own copy of the project, the price appears here a minute or two after you save.</p>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">How it decides</h2>
+    <p>The usual price is the middle price of the last 90 days. No verdict is given until 30 days are on record. These three examples use made-up prices.</p>
+    <div id="examples"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Prices come from the <a href="https://www.cheapshark.com/">CheapShark</a> API and are in US dollars, before tax. Not affiliated with CheapShark, Valve or Steam. <a href="https://github.com/quentin-drucker/fake-sale-detector">Source code</a></p>
+</footer>
+<noscript>This page needs JavaScript to draw the price history.</noscript>
+</body>
+</html>

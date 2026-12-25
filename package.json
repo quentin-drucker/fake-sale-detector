@@ -1,0 +1,10 @@
+{
+  "name": "fake-sale-detector",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "record": "node record.js",
+    "test": "node --test"
+  }
+}

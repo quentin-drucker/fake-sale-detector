@@ -1,0 +1,53 @@
+name: Record prices
+
+on:
+  schedule:
+    - cron: '17 19 * * *' # daily, after Steam's usual 10 a.m. Pacific price changes
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency: record
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # not the commit that started the run, which may be behind the last recording
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node --test
+
+      # Save and publish whatever was recorded, even if one product failed. The last step reports the failure.
+      - id: record
+        run: node record.js
+        continue-on-error: true
+      - name: Save data.json
+        run: |
+          git add data.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record prices for $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - run: mkdir _site && cp index.html style.css page.js verdict.js data.json _site/
+      - uses: actions/upload-pages-artifact@v5
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      - if: steps.record.outcome == 'failure'
+        run: echo "::error::Some prices were not recorded. See the record step." && exit 1
