@@ -7,6 +7,9 @@ export const WINDOW_DAYS = 90; // "usual price" is the median over this many day
 export const DAY = 86400000;
 export const money = (n) => `$${n.toFixed(2)}`;
 
+// The app ID in a Steam store link, or undefined.
+export const steamAppId = (link) => link.trim().match(/^https?:\/\/store\.steampowered\.com\/app\/(\d+)(?:[/?#]|$)/)?.[1];
+
 function median(numbers) {
   const s = [...numbers].sort((a, b) => a - b);
   const mid = s.length >> 1;
@@ -36,6 +39,7 @@ export function judge(history) {
   if (price < usual && price <= lowest) {
     return {
       kind: 'low',
+      usual,
       label: 'Real low',
       reason: `${price < lowest ? 'Cheaper than' : 'Matches the lowest price in'} all ${earlier.length} earlier days on record. It usually costs ${money(usual)}.`,
     };
@@ -43,6 +47,7 @@ export function judge(history) {
   if (onSale && price >= usual) {
     return {
       kind: 'fake',
+      usual,
       label: 'Fake sale',
       reason: `Marked down from ${money(was)}, but it usually costs ${money(usual)} anyway.`,
     };
@@ -50,12 +55,14 @@ export function judge(history) {
   if (onSale) {
     return {
       kind: 'discount',
+      usual,
       label: 'Real discount, not the lowest',
       reason: `Below the usual ${money(usual)}, but it has been as low as ${money(lowest)}.`,
     };
   }
   return {
     kind: 'regular',
+    usual,
     label: 'No sale claimed',
     reason: `It usually costs ${money(usual)}. The lowest on record is ${money(lowest)}.`,
   };

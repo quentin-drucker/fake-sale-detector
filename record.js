@@ -1,18 +1,21 @@
 // Records today's Steam price for every link in links.txt into data.json.
-// Prices come from CheapShark's public API (https://apidocs.cheapshark.com), two requests per run.
+// Prices come from CheapShark's public API (https://apidocs.cheapshark.com), one request for all
+// prices plus one per 25 games for their all-time lows.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { steamAppId } from './verdict.js';
 
 const API = 'https://www.cheapshark.com/api/1.0';
 const STEAM = '1'; // CheapShark's store ID for Steam
-const MAX_LINKS = 25; // the most games CheapShark's /games lookup takes at once
+const MAX_LINKS = 60; // the most deals CheapShark returns at once
+const BATCH = 25; // the most games its /games lookup takes at once
 
 export function parseLinks(text) {
   const ids = [];
   text.split(/\r?\n/).forEach((raw, i) => {
     const line = raw.trim();
     if (!line || line.startsWith('#')) return;
-    const id = line.match(/^https?:\/\/store\.steampowered\.com\/app\/(\d+)(?:[/?#]|$)/)?.[1];
+    const id = steamAppId(line);
     if (!id) throw new Error(`links.txt line ${i + 1} is not a Steam store link: ${line}`);
     if (!ids.includes(id)) ids.push(id);
   });
@@ -38,7 +41,8 @@ export function addDay(data, ids, deals, games, today) {
       const low = games[deal.gameID]?.cheapestPriceEver;
       const old = data.products[id];
       data.products[id] = {
-        title: deal.title,
+        title: deal.title.replace(/\s+/g, ' ').trim(),
+        thumb: deal.thumb, // small cover, used if Steam has no box art
         dealID: deal.dealID,
         // The lowest price CheapShark has seen at any store it tracks, not only Steam.
         anyStoreLow: low
@@ -53,7 +57,18 @@ export function addDay(data, ids, deals, games, today) {
   return problems;
 }
 
-async function get(path) {
+async function get(path, tries = 3) {
+  try {
+    return await getOnce(path);
+  } catch (error) {
+    if (tries === 1) throw error;
+    console.warn(`${error.message}. Trying again in a minute.`);
+    await new Promise((resolve) => setTimeout(resolve, 60000));
+    return get(path, tries - 1);
+  }
+}
+
+async function getOnce(path) {
   const response = await fetch(API + path, {
     headers: { 'User-Agent': 'price-history-recorder/1.0 (a few products, once a day)' },
     signal: AbortSignal.timeout(30000),
@@ -73,11 +88,13 @@ async function main() {
   );
 
   let deals = [];
-  let games = {};
+  const games = {};
   if (ids.length) {
-    deals = await get(`/deals?storeID=${STEAM}&steamAppID=${ids.join(',')}`);
+    deals = await get(`/deals?storeID=${STEAM}&pageSize=${MAX_LINKS}&steamAppID=${ids.join(',')}`);
     const gameIDs = [...new Set(deals.map((d) => d.gameID))];
-    if (gameIDs.length) games = await get(`/games?ids=${gameIDs.join(',')}`);
+    for (let i = 0; i < gameIDs.length; i += BATCH) {
+      Object.assign(games, await get(`/games?ids=${gameIDs.slice(i, i + BATCH).join(',')}`));
+    }
   }
 
   const problems = addDay(data, ids, deals, games, new Date().toISOString().slice(0, 10));

@@ -3,6 +3,7 @@ name: Record prices
 on:
   schedule:
     - cron: '17 19 * * *' # daily, after Steam's usual 10 a.m. Pacific price changes
+    - cron: '47 22 * * *' # backup, because GitHub sometimes skips a run; it replaces the day's prices
   push:
     branches: [main]
   workflow_dispatch:

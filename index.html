@@ -1,12 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fake Sale Detector</title>
 <meta name="description" content="Records Steam prices every day and tells a real low from a fake sale.">
-<meta name="theme-color" content="#d5dde2">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect y='5' width='32' height='22' rx='3' fill='%23ffd60a'/><path d='M7 21 25 11' stroke='%23152238' stroke-width='4'/></svg>">
+<script>
+  // Dark unless the visitor chose light. Runs first so the page never flashes.
+  try { document.documentElement.dataset.theme = localStorage.getItem('theme') === 'light' ? 'light' : 'dark'; } catch {}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
@@ -14,28 +17,57 @@
 <script type="module" src="page.js"></script>
 </head>
 <body>
-<header>
-  <h1>Fake Sale Detector</h1>
-  <p>A “sale” means little until you know what the thing usually costs. This records the Steam price of each game once a day and judges the sale against that history.</p>
+<header class="wrap">
+  <div class="intro">
+    <h1>Fake Sale Detector</h1>
+    <p>A “sale” means little until you know what the thing usually costs. This records the Steam price of each game every day and judges the sale against that history.</p>
+    <button id="theme" type="button">Switch to light mode</button>
+  </div>
+  <div id="status" class="panel"></div>
 </header>
 
 <main>
-  <section aria-labelledby="tracked">
-    <h2 id="tracked">On the shelf now</h2>
-    <div id="products"><p>Loading prices…</p></div>
-    <p class="add"><a id="add" href="https://github.com/quentin-drucker/fake-sale-detector/edit/main/links.txt">Add a product</a> by pasting its Steam link on a new line. On your own copy of the project, the price appears here a minute or two after you save.</p>
+  <section class="wrap" aria-labelledby="check">
+    <h2 id="check">Check any game</h2>
+    <p>Paste a Steam link or type a name to see today’s price at each store and whether it has ever been cheaper.</p>
+    <form id="lookup">
+      <input id="query" name="query" type="text" required minlength="2" maxlength="300" autocomplete="off" aria-label="Steam link or game name" placeholder="Steam link or game name">
+      <button class="solid">Check price</button>
+    </form>
+    <div id="found" aria-live="polite"></div>
   </section>
 
-  <section aria-labelledby="how">
+  <section class="wall" aria-labelledby="tracked">
+    <div class="wrap">
+      <h2 id="tracked">On the shelf now</h2>
+      <div id="shelf"><p class="panel">Loading prices…</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="claims">
+    <h2 id="claims">Every claimed discount, side by side</h2>
+    <p>The bar runs from the “was” price down to today’s price. A green mark shows the lowest price CheapShark has seen at any store, so a dot far to its right has been beaten before.</p>
+    <div id="overview" class="panel"></div>
+  </section>
+
+  <section class="wrap" aria-labelledby="how">
     <h2 id="how">How it decides</h2>
     <p>The usual price is the middle price of the last 90 days. No verdict is given until 30 days are on record. These three examples use made-up prices.</p>
     <div id="examples"></div>
   </section>
+
 </main>
 
-<footer>
-  <p>Prices come from the <a href="https://www.cheapshark.com/">CheapShark</a> API and are in US dollars, before tax. Not affiliated with CheapShark, Valve or Steam. <a href="https://github.com/quentin-drucker/fake-sale-detector">Source code</a></p>
+<footer class="wrap">
+  <p>Prices come from the <a href="https://www.cheapshark.com/">CheapShark</a> API and are in US dollars, before tax. Cover art belongs to each game’s publisher. Not affiliated with CheapShark, Valve or Steam. <a href="https://github.com/quentin-drucker/fake-sale-detector">Source code</a></p>
 </footer>
+
+<dialog id="detail" aria-label="Price history"></dialog>
+
+<svg class="defs" width="0" height="0" aria-hidden="true">
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" class="hatch"/></pattern>
+  <linearGradient id="fade" x2="0" y2="1"><stop class="fade" stop-opacity=".45"/><stop offset="1" class="fade" stop-opacity=".04"/></linearGradient>
+</svg>
 <noscript>This page needs JavaScript to draw the price history.</noscript>
 </body>
 </html>

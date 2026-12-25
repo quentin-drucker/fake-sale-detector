@@ -5,17 +5,17 @@ low from a fake "sale".
 
 **[See the prices](https://quentin-drucker.github.io/fake-sale-detector/)**
 
-![Two example shelf labels with price charts: one judged a fake sale, one a real low](preview.png)
+![Game boxes on a dark pegboard shelf, each with a yellow price label, a claimed discount and a small price chart](preview.png)
 
-*The picture shows the page's built-in examples, which use made-up prices. The tracked games use real ones. Recording
-started on December 25, 2026, so the first verdicts are due in late January 2027.*
+It tracks 24 games. Recording started on December 25, 2026, so the first verdicts are due around January 24, 2027.
 
 ## Track something
 
 1. Fork this repo (or use your own copy). In **Settings > Pages**, set the source to **GitHub Actions**, and enable
    workflows in the **Actions** tab.
-2. Paste Steam store links into [`links.txt`](links.txt), one per line, up to 25.
-3. Commit to `main`. The job records today's prices, publishes the page, and then runs once a day.
+2. Paste Steam store links into [`links.txt`](links.txt), one per line, up to 60. **Check any game** on the page can look
+   a game up by name and copy its link for you.
+3. Commit to `main`. The job records today's prices and publishes the page, then runs every day on GitHub's servers.
 
 To stop recording, run `gh workflow disable record.yml` or use the **Actions** tab. Removing a link hides that product
 but keeps its history in `data.json`.
@@ -38,10 +38,16 @@ A sale that never ends turns into "Fake sale" once the sale price *is* the usual
 ## Where the prices come from
 
 Prices come from the [CheapShark API](https://apidocs.cheapshark.com), which is free and invites use on other sites as
-long as deal links go through CheapShark. The job makes two small requests a day and never contacts Steam, whose terms
-don't allow scripts. "Lowest at any store" is CheapShark's own figure and doesn't affect the verdict.
+long as deal links go through CheapShark. Each run makes a few small requests and never contacts Steam, whose terms
+don't allow scripts. Visitors' browsers load the cover art from Steam's image servers. "Lowest at any store" is CheapShark's own figure
+and doesn't affect the verdict.
 
-Prices are US dollars, before tax, read once a day, so a sale that lasts a few hours can be missed. This project isn't
+**Check any game** compares today's prices at Steam and the other PC game stores CheapShark covers with the lowest price
+ever seen. Daily tracking and verdicts are for Steam prices only. The rules themselves don't care about the store, so
+another one could be added if it offers a price source that permits this.
+
+Prices are US dollars, before tax. A second run each day covers for one that GitHub skips, and the later run's price is
+kept, so a sale that lasts a few hours can be missed. This project isn't
 affiliated with CheapShark, Valve or Steam.
 
 ## Run it locally

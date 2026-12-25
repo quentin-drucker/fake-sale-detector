@@ -2,11 +2,153 @@
  "tracked": [
   "632470",
   "1086940",
-  "1145350"
+  "1145350",
+  "1245620",
+  "1091500",
+  "1903340",
+  "1174180",
+  "292030",
+  "1030300",
+  "2379780",
+  "413150",
+  "427520",
+  "289070",
+  "2050650",
+  "1593500",
+  "275850",
+  "753640",
+  "264710",
+  "1426210",
+  "646570",
+  "504230",
+  "294100",
+  "105600",
+  "620"
  ],
  "products": {
+  "620": {
+   "title": "Portal 2",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/bd23943dcd0280aa2cdc066e2f86d2185cfd4cce/capsule_231x87.jpg?t=1790187113",
+   "dealID": "rwQ2JCEr5NOySyBsAj6fyPuZg4qMlh9w67U%2BmM6b2VE%3D",
+   "anyStoreLow": {
+    "price": 0.99,
+    "date": "2019-06-25"
+   },
+   "history": [
+    ["2026-12-25", 1.99, 9.99]
+   ]
+  },
+  "105600": {
+   "title": "Terraria",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/capsule_231x87.jpg?t=1792530636",
+   "dealID": "%2B7y%2FjZTRXxyTajQx%2FtvBN1%2BoisI6Iv5D7TL9ma6o7lU%3D",
+   "anyStoreLow": {
+    "price": 1.99,
+    "date": "2014-06-21"
+   },
+   "history": [
+    ["2026-12-25", 4.99, 9.99]
+   ]
+  },
+  "264710": {
+   "title": "Subnautica",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/capsule_231x87.jpg?t=1797241335",
+   "dealID": "vtFPULO5fMTievNSWlTv5UwIr%2BUX4vKKEMUuxFCG1s8%3D",
+   "anyStoreLow": {
+    "price": 7.39,
+    "date": "2025-08-19"
+   },
+   "history": [
+    ["2026-12-25", 7.49, 29.99]
+   ]
+  },
+  "275850": {
+   "title": "No Man's Sky",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275850/b580ec1af3eba9d81a6e0ad6af9622d6698cef34/capsule_231x87.jpg?t=1795617043",
+   "dealID": "ji9JZ06Ge%2BhBJuM%2FvUfSiZQmsJtyZq2m5cwn5zVhRG8%3D",
+   "anyStoreLow": {
+    "price": 15.49,
+    "date": "2019-12-26"
+   },
+   "history": [
+    ["2026-12-25", 23.99, 59.99]
+   ]
+  },
+  "289070": {
+   "title": "Sid Meiers Civilization VI",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
+   "dealID": "5xRuVIgFiH0TW2PTPJPlTN4NYMjAt4bg3p1CvKMMJv8%3D",
+   "anyStoreLow": {
+    "price": 2.29,
+    "date": "2026-11-25"
+   },
+   "history": [
+    ["2026-12-25", 5.99, 59.99]
+   ]
+  },
+  "292030": {
+   "title": "The Witcher 3: Wild Hunt Remastered",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/18d06e8c33631b92a9727ac73cce3f4d81168ce8/capsule_231x87.jpg?t=1797005586",
+   "dealID": "euqnWBWrNuYJRZcmBvRsrfFRGIoPWUgNODLCgSA%2BDTY%3D",
+   "anyStoreLow": {
+    "price": 7.09,
+    "date": "2019-12-26"
+   },
+   "history": [
+    ["2026-12-25", 19.99, 49.99]
+   ]
+  },
+  "294100": {
+   "title": "RimWorld",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/a805ac5e3ceb54a2d7d3e1c1049907f1ef8bbb89/capsule_231x87.jpg?t=1782756789",
+   "dealID": "GkSnZ3JNreBoSR%2F%2BxFCWk4W5IWZqi%2FM2EFSRwpbzsDA%3D",
+   "anyStoreLow": {
+    "price": 24.14,
+    "date": "2024-07-01"
+   },
+   "history": [
+    ["2026-12-25", 27.99, 34.99]
+   ]
+  },
+  "413150": {
+   "title": "Stardew Valley",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/capsule_231x87.jpg?t=1786554168",
+   "dealID": "nnV4CAy%2FSNFdauueGk5i77t%2B8%2F1DlMAY567iPs2l654%3D",
+   "anyStoreLow": {
+    "price": 5.99,
+    "date": "2019-12-26"
+   },
+   "history": [
+    ["2026-12-25", 8.99, 14.99]
+   ]
+  },
+  "427520": {
+   "title": "Factorio",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343",
+   "dealID": "SgZ%2BVL2%2F98RUFnmImoR7yVDxkY%2FccHN8ZmqKSmqyrDY%3D",
+   "anyStoreLow": {
+    "price": 20,
+    "date": "2016-02-25"
+   },
+   "history": [
+    ["2026-12-25", 35, 35]
+   ]
+  },
+  "504230": {
+   "title": "Celeste",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/capsule_231x87.jpg?t=1714089525",
+   "dealID": "dPa6mWDMGSef4%2FAdNuQBsxOHDUbNZ3ttlethrFug6DQ%3D",
+   "anyStoreLow": {
+    "price": 1.99,
+    "date": "2024-06-27"
+   },
+   "history": [
+    ["2026-12-25", 4.99, 19.99]
+   ]
+  },
   "632470": {
    "title": "Disco Elysium - The Final Cut",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/e2afca9fe9b3e70e0da58b3006c893f6d07d10d6/capsule_231x87.jpg?t=1780913406",
    "dealID": "Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D",
    "anyStoreLow": {
     "price": 3.59,
@@ -16,8 +158,45 @@
     ["2026-12-25", 3.99, 39.99]
    ]
   },
+  "646570": {
+   "title": "Slay the Spire",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646570/capsule_231x87.jpg?t=1774015376",
+   "dealID": "aT6le8%2F%2Bg0jydNvrXNLRHxRqZmjcK%2BSKlEr44DBfRws%3D",
+   "anyStoreLow": {
+    "price": 2.49,
+    "date": "2025-12-18"
+   },
+   "history": [
+    ["2026-12-25", 6.24, 24.99]
+   ]
+  },
+  "753640": {
+   "title": "Outer Wilds",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/c3b501a7177b6c902c69565366d4c5f4b82f23fe/capsule_231x87.jpg?t=1785424341",
+   "dealID": "pN8OTD%2FTcxGt71MNNBZOZViNV1fu8TgdkOQqosjKUow%3D",
+   "anyStoreLow": {
+    "price": 9.74,
+    "date": "2026-11-20"
+   },
+   "history": [
+    ["2026-12-25", 12.49, 24.99]
+   ]
+  },
+  "1030300": {
+   "title": "Hollow Knight: Silksong",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg?t=1797001238",
+   "dealID": "Olae4m2LeccgcOv02vUbGxnba1q6Md509R6CDonwrFY%3D",
+   "anyStoreLow": {
+    "price": 14.99,
+    "date": "2026-06-17"
+   },
+   "history": [
+    ["2026-12-25", 14.99, 19.99]
+   ]
+  },
   "1086940": {
    "title": "Baldur's Gate 3",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/3dd81008e9c385caf68152450c22353f6a8abec9/capsule_231x87.jpg?t=1797422384",
    "dealID": "fhCVJrHAZMavLVhZUO%2F9lmnBju1KGSEwuceGgK7ByXs%3D",
    "anyStoreLow": {
     "price": 38.99,
@@ -27,8 +206,21 @@
     ["2026-12-25", 38.99, 59.99]
    ]
   },
+  "1091500": {
+   "title": "Cyberpunk 2077",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/590e0988a2fb79f44d3e31e41fd4949eb76abc41/capsule_231x87.jpg?t=1794474878",
+   "dealID": "ezTZN4WxuyjkES3Kd8g8u6%2BmOKCOxPZacQz798UprZk%3D",
+   "anyStoreLow": {
+    "price": 17.99,
+    "date": "2026-06-17"
+   },
+   "history": [
+    ["2026-12-25", 17.99, 59.99]
+   ]
+  },
   "1145350": {
    "title": "Hades II",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/10c9138570a8d7ac9144f601ab0f2ccbc820337e/capsule_231x87.jpg?t=1779901265",
    "dealID": "bvpO%2FWkluJf8hKbYUbwauDKGpNUvoJOSBDiJNUP2Jf0%3D",
    "anyStoreLow": {
     "price": 17.99,
@@ -36,6 +228,90 @@
    },
    "history": [
     ["2026-12-25", 17.99, 29.99]
+   ]
+  },
+  "1174180": {
+   "title": "Red Dead Redemption 2",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961",
+   "dealID": "cQN5SQRQu7X7qpiZ6H%2Fp4aRdfn6cj3A9vp%2BdJmvABjk%3D",
+   "anyStoreLow": {
+    "price": 11.96,
+    "date": "2026-12-01"
+   },
+   "history": [
+    ["2026-12-25", 14.99, 59.99]
+   ]
+  },
+  "1245620": {
+   "title": "ELDEN RING",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/capsule_231x87.jpg?t=1790290043",
+   "dealID": "NUAl9SOFl4KOLt0Y1XBLssw04hFw93tIbj19hMZfV94%3D",
+   "anyStoreLow": {
+    "price": 29.95,
+    "date": "2025-07-01"
+   },
+   "history": [
+    ["2026-12-25", 38.99, 59.99]
+   ]
+  },
+  "1426210": {
+   "title": "It Takes Two",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/capsule_231x87.jpg?t=1796999535",
+   "dealID": "yK9aqIEJjipAe5hoxP4skEqH3Sp98rdVBdGO7TlkTm4%3D",
+   "anyStoreLow": {
+    "price": 7.99,
+    "date": "2024-12-11"
+   },
+   "history": [
+    ["2026-12-25", 7.99, 39.99]
+   ]
+  },
+  "1593500": {
+   "title": "God of War",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/capsule_231x87.jpg?t=1763059412",
+   "dealID": "oK%2FniatkLY3wX6ZduiE4v4izT3LSOrNC3MrV4JpARoQ%3D",
+   "anyStoreLow": {
+    "price": 16.36,
+    "date": "2026-12-22"
+   },
+   "history": [
+    ["2026-12-25", 19.99, 49.99]
+   ]
+  },
+  "1903340": {
+   "title": "Clair Obscur: Expedition 33",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/001d4a5d81e4bb9055b789240e78e04ef6e6da38/capsule_231x87.jpg?t=1797521634",
+   "dealID": "F%2F38xmumeYMs9bo2%2B2SXb0zzP1QXPbASvOMKoSXhCrE%3D",
+   "anyStoreLow": {
+    "price": 30.79,
+    "date": "2025-11-22"
+   },
+   "history": [
+    ["2026-12-25", 34.99, 49.99]
+   ]
+  },
+  "2050650": {
+   "title": "Resident Evil 4",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_231x87.jpg?t=1772502922",
+   "dealID": "roh0QEP6cimHqAl5Z5AB1AEtfyDhGWTbhihZGYgZ3Pc%3D",
+   "anyStoreLow": {
+    "price": 4.99,
+    "date": "2020-06-08"
+   },
+   "history": [
+    ["2026-12-25", 9.99, 39.99]
+   ]
+  },
+  "2379780": {
+   "title": "Balatro",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/554b5f66f60e80b43f910cba21d23af16ed897be/capsule_231x87.jpg?t=1790693638",
+   "dealID": "RCIUTQLOwqi16XvgsDJaPNK2qFzDJKSY6repEX%2BNLTk%3D",
+   "anyStoreLow": {
+    "price": 10.08,
+    "date": "2026-11-23"
+   },
+   "history": [
+    ["2026-12-25", 11.99, 14.99]
    ]
   }
  }

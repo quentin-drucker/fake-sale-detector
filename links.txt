@@ -1,4 +1,25 @@
-# Paste Steam store links here, one per line. Lines starting with # are ignored.
-https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
+# Paste Steam store links here, one per line, up to 60. Lines starting with # are ignored.
+https://store.steampowered.com/app/632470/Disco_Elysium/
 https://store.steampowered.com/app/1086940/Baldurs_Gate_3/
 https://store.steampowered.com/app/1145350/Hades_II/
+https://store.steampowered.com/app/1245620/ELDEN_RING/
+https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/
+https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/
+https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/
+https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/
+https://store.steampowered.com/app/2379780/Balatro/
+https://store.steampowered.com/app/413150/Stardew_Valley/
+https://store.steampowered.com/app/427520/Factorio/
+https://store.steampowered.com/app/289070/Civilization_VI/
+https://store.steampowered.com/app/2050650/Resident_Evil_4/
+https://store.steampowered.com/app/1593500/God_of_War/
+https://store.steampowered.com/app/275850/No_Mans_Sky/
+https://store.steampowered.com/app/753640/Outer_Wilds/
+https://store.steampowered.com/app/264710/Subnautica/
+https://store.steampowered.com/app/1426210/It_Takes_Two/
+https://store.steampowered.com/app/646570/Slay_the_Spire/
+https://store.steampowered.com/app/504230/Celeste/
+https://store.steampowered.com/app/294100/RimWorld/
+https://store.steampowered.com/app/105600/Terraria/
+https://store.steampowered.com/app/620/Portal_2/
